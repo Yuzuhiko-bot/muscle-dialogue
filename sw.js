@@ -1,4 +1,4 @@
-const CACHE_NAME = 'muscle-dialogue-v1.20.49';
+const CACHE_NAME = 'muscle-dialogue-v1.20.50';
 const ASSETS = [
     './',
     './index.html',

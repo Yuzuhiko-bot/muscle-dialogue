@@ -4,10 +4,10 @@ function saveApiKey(key) { localStorage.setItem('muscleDialog_apiKey', key); }
 
 // AIモデルの取得と保存
 function getSelectedModel() { 
-  let model = localStorage.getItem('muscleDialog_aiModel') || 'gemini-3.8-flash';
-  const validModels = ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash'];
+  let model = localStorage.getItem('muscleDialog_aiModel') || 'gemini-4-hydrogen';
+  const validModels = ['gemini-4-hydrogen', 'gemini-3.8-flash', 'gemini-3.7-flash'];
   if (!validModels.includes(model)) {
-    model = 'gemini-3.8-flash';
+    model = 'gemini-4-hydrogen';
     localStorage.setItem('muscleDialog_aiModel', model);
   }
   return model;
